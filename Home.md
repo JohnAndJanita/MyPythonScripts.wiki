@@ -16,4 +16,4 @@ A typical process for processing photos is:
  * Save the new photo over the old one.  This results in a new photo with today's date.
  * Use [[Photo Renamer]] again with the -d switch to replace that date with one from the filename.
 
-7, Use [[CRC32]] again to create an updated CRCS.CSV file.
+7. Use [[CRC32]] again to create an updated CRCS.CSV file.
